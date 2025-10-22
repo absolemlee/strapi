@@ -1,0 +1,17 @@
+{
+  "collectionName": "components_sections_event_lists",
+  "info": {
+    "displayName": "EventList",
+    "icon": "bulletList"
+  },
+  "options": {},
+  "attributes": {
+    "embedHtml": {
+      "type": "text"
+    },
+    "sourceUrl": {
+      "type": "string"
+    }
+  },
+  "config": {}
+}

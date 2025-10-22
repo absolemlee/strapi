@@ -1,26 +1,23 @@
 {
   "collectionName": "components_shared_seos",
-  "info": {
-    "name": "Seo",
-    "icon": "allergies",
-    "displayName": "Seo",
-    "description": ""
-  },
-  "options": {},
+  "info": { "displayName": "SEO", "description": "Canonical & SEO fields" },
   "attributes": {
-    "metaTitle": {
-      "type": "string",
-      "required": true
-    },
-    "metaDescription": {
-      "type": "text",
-      "required": true
-    },
-    "shareImage": {
-      "type": "media",
-      "multiple": false,
-      "required": false,
-      "allowedTypes": ["images"]
+    "title": { "type": "string" },
+    "metaDescription": { "type": "text" },
+    "canonicalOverride": { "type": "string" },
+    "computedCanonical": { "type": "string" },
+    "noindex": { "type": "boolean", "default": false },
+    "nofollow": { "type": "boolean", "default": false },
+    "ogTitle": { "type": "string" },
+    "ogDescription": { "type": "text" },
+    "ogImage": { "type": "media", "allowedTypes": ["images"] },
+    "twitterTitle": { "type": "string" },
+    "twitterDescription": { "type": "text" },
+    "twitterImage": { "type": "media", "allowedTypes": ["images"] },
+    "hreflangs": {
+      "type": "component",
+      "repeatable": true,
+      "component": "shared.hreflang-link"
     }
   }
 }

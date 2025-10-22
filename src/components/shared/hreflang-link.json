@@ -1,0 +1,8 @@
+{
+  "collectionName": "components_shared_hreflang_links",
+  "info": { "displayName": "Hreflang Link", "description": "Alternate language URL" },
+  "attributes": {
+    "locale": { "type": "string", "required": true },
+    "url": { "type": "string", "required": true }
+  }
+}

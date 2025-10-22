@@ -1,0 +1,17 @@
+{
+  "collectionName": "components_sections_maps",
+  "info": {
+    "displayName": "Map",
+    "icon": "paperPlane"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "mapEmbedHtml": {
+      "type": "text"
+    }
+  },
+  "config": {}
+}

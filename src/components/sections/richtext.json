@@ -1,0 +1,14 @@
+{
+  "collectionName": "components_sections_richtexts",
+  "info": {
+    "displayName": "Richtext",
+    "icon": "pencil"
+  },
+  "options": {},
+  "attributes": {
+    "content": {
+      "type": "blocks"
+    }
+  },
+  "config": {}
+}

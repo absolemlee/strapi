@@ -1,0 +1,15 @@
+{
+  "kind": "collectionType",
+  "collectionName": "sites",
+  "info": { "singularName": "site", "pluralName": "sites", "displayName": "Site" },
+  "options": { "draftAndPublish": true },
+  "attributes": {
+    "name": { "type": "string", "required": true, "unique": true },
+    "baseUrl": { "type": "string", "required": true },
+    "localePrefixStrategy": { "type": "enumeration", "enum": ["none", "prefix-default", "prefix-all"], "default": "prefix-default" },
+    "defaultLocale": { "type": "string", "default": "en" },
+    "trailingSlash": { "type": "enumeration", "enum": ["keep", "remove"], "default": "keep" },
+    "robotsDefaultNoindex": { "type": "boolean", "default": false },
+    "robotsDefaultNofollow": { "type": "boolean", "default": false }
+  }
+}
